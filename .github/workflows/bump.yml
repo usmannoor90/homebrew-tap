@@ -1,0 +1,27 @@
+# Keeps the Tapwise cask on the latest release, using this repo's own token.
+name: Update Tapwise cask
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bump to the latest release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          bin/bump-tapwise
+          if ! git diff --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -am "tapwise $(sed -n 's/^  version "\(.*\)"$/\1/p' Casks/tapwise.rb)"
+            git push
+          fi
