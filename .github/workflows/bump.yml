@@ -1,5 +1,5 @@
-# Keeps the Tapwise cask on the latest release, using this repo's own token.
-name: Update Tapwise cask
+# Keeps the LiftDrop cask on the latest release, using this repo's own token.
+name: Update LiftDrop cask
 on:
   schedule:
     - cron: "17 */6 * * *"
@@ -18,10 +18,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          bin/bump-tapwise
+          bin/bump-liftdrop
           if ! git diff --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -am "tapwise $(sed -n 's/^  version "\(.*\)"$/\1/p' Casks/tapwise.rb)"
+            git commit -am "liftdrop $(sed -n 's/^  version "\(.*\)"$/\1/p' Casks/liftdrop.rb)"
             git push
           fi
