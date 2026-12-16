@@ -1,6 +1,6 @@
 cask "tapwise" do
-  version "2.0.2"
-  sha256 "dd55df0a8f6772e3d1104d6b5d1f88a79a606360bc635ebacf3eada65fab1f07"
+  version "2.1.0"
+  sha256 "a6942547aafaf40aeff9994154a60f9f40eb9e58330ee3db6df64eba880a5102"
 
   url "https://github.com/usmannoor90/tapwise/releases/download/v#{version}/Tapwise.zip"
   name "Tapwise"
