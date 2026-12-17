@@ -1,3 +1,4 @@
 {
-  "tapwise": "liftdrop"
+  "tapwise": "touchsnap",
+  "liftdrop": "touchsnap"
 }

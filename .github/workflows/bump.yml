@@ -1,5 +1,5 @@
-# Keeps the LiftDrop cask on the latest release, using this repo's own token.
-name: Update LiftDrop cask
+# Keeps the TouchSnap cask on the latest release, using this repo's own token.
+name: Update TouchSnap cask
 on:
   schedule:
     - cron: "17 */6 * * *"
@@ -18,10 +18,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          bin/bump-liftdrop
+          bin/bump-touchsnap
           if ! git diff --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -am "liftdrop $(sed -n 's/^  version "\(.*\)"$/\1/p' Casks/liftdrop.rb)"
+            git commit -am "touchsnap $(sed -n 's/^  version "\(.*\)"$/\1/p' Casks/touchsnap.rb)"
             git push
           fi

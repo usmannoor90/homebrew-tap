@@ -1,15 +1,15 @@
-cask "liftdrop" do
-  version "2.7.0"
-  sha256 "2e80591c7e9f2794817b239e2456295216d2ce3e9e154c7b59429520e523e05d"
+cask "touchsnap" do
+  version "2.8.0"
+  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
 
-  url "https://github.com/usmannoor90/liftdrop/releases/download/v#{version}/LiftDrop.zip"
-  name "LiftDrop"
+  url "https://github.com/usmannoor90/touchsnap/releases/download/v#{version}/TouchSnap.zip"
+  name "TouchSnap"
   desc "Instant Windows-style tap to click and tap-drag for the trackpad"
-  homepage "https://usmannoor90.github.io/liftdrop/"
+  homepage "https://usmannoor90.github.io/touchsnap/"
 
   depends_on macos: :ventura
 
-  app "LiftDrop.app"
+  app "TouchSnap.app"
 
   uninstall quit: "io.github.usmannoor90.Tapwise"
 
@@ -20,10 +20,10 @@ cask "liftdrop" do
   ]
 
   caveats <<~EOS
-    LiftDrop (formerly Tapwise) is not signed with a paid Apple certificate.
+    TouchSnap (formerly TouchSnap) is not signed with a paid Apple certificate.
     The first time you open it, macOS warns: click Done, then System Settings >
-    Privacy & Security > Open Anyway. Then allow LiftDrop in Accessibility and
+    Privacy & Security > Open Anyway. Then allow TouchSnap in Accessibility and
     turn off the macOS "Tap to click" and "Use trackpad for dragging" settings.
-    The LiftDrop window walks you through it.
+    The TouchSnap window walks you through it.
   EOS
 end
