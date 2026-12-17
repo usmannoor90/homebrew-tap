@@ -1,6 +1,6 @@
 cask "liftdrop" do
-  version "2.5.2"
-  sha256 "cffce084bac9251e335b8316cda7e14e4d846044deff9400eef6b789f3bd3913"
+  version "2.6.1"
+  sha256 "a6bb346d43ba4cd4c205daa3f8313f9029aa3fa692d4205952efe3c85bcf97b7"
 
   url "https://github.com/usmannoor90/liftdrop/releases/download/v#{version}/LiftDrop.zip"
   name "LiftDrop"
