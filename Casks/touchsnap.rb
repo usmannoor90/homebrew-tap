@@ -20,7 +20,7 @@ cask "touchsnap" do
   ]
 
   caveats <<~EOS
-    TouchSnap (formerly TouchSnap) is not signed with a paid Apple certificate.
+    TouchSnap (formerly LiftDrop) is not signed with a paid Apple certificate.
     The first time you open it, macOS warns: click Done, then System Settings >
     Privacy & Security > Open Anyway. Then allow TouchSnap in Accessibility and
     turn off the macOS "Tap to click" and "Use trackpad for dragging" settings.
