@@ -1,6 +1,6 @@
 cask "touchsnap" do
-  version "2.12.1"
-  sha256 "106ea2af8ce90ed6a5d54503728ee5c599bd3706afcbce140a5f05a9526583cd"
+  version "2.13.1"
+  sha256 "0055367c1ab2486371439fb74f5508205d3334e57071f752f20f7bde667ef081"
 
   url "https://github.com/usmannoor90/touchsnap/releases/download/v#{version}/TouchSnap.zip"
   name "TouchSnap"
