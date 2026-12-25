@@ -4,7 +4,7 @@ cask "touchsnap" do
 
   url "https://github.com/usmannoor90/touchsnap/releases/download/v#{version}/TouchSnap.zip"
   name "TouchSnap"
-  desc "Instant Windows-style tap to click and tap-drag for the trackpad"
+  desc "Instant tap to click and tap-drag, plus cut, paste and paths in Finder"
   homepage "https://usmannoor90.github.io/touchsnap/"
 
   depends_on macos: :ventura
